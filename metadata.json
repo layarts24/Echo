@@ -1,0 +1,6 @@
+{
+  "name": "Echo - Inteligência de Voz",
+  "description": "Transmita sua voz em insights acionáveis com IA. Organize pensamentos, projetos e ideias musicais instantaneamente.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
